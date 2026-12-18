@@ -1,8 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mgnsoftware.github.io/casa-oaxtepec/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa3.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa6.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa7.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa8.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa9.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa12.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa13.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa14.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa15.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa16.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa17.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa18.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa19.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa20.jpg</image:loc></image:image>
+    <image:image><image:loc>https://mgnsoftware.github.io/casa-oaxtepec/pics/casa21.jpg</image:loc></image:image>
   </url>
 </urlset>
