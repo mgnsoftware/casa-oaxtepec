@@ -1,4 +1,4 @@
 User-agent: *
-Allow: /
+Allow: /casa-oaxtepec/
 
 Sitemap: https://mgnsoftware.github.io/casa-oaxtepec/sitemap.xml
